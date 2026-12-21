@@ -1,0 +1,273 @@
+@font-face{font-family:Dawn;src:url('assets/fonts/CormorantGaramond-Bold.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Leaves;src:url('assets/fonts/Lora-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
+/* Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+/* Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+ */
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:#fff4d6}
+body{display:grid;place-items:center;height:100vh;height:100dvh;grid-template-columns:minmax(0,1fr);font:16px system-ui,sans-serif}
+main{position:relative;overflow:hidden;background:#000;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+canvas{display:block;width:100%;height:100%}
+button{border:0;position:absolute;cursor:pointer;color:transparent;background:transparent;padding:0;touch-action:none;-webkit-tap-highlight-color:transparent;border-radius:10px;user-select:none;-webkit-touch-callout:none}
+button:focus-visible{outline:3px solid #fffadd;outline-offset:1px}
+button:disabled{cursor:default}
+.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#loading{position:absolute;top:42%;width:100%;text-align:center}
+.scrollWindow{position:absolute;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.scrollWindow:active{cursor:grabbing}
+.scrollWindow::-webkit-scrollbar{display:none}
+#initials{position:absolute;background:transparent;color:#ffedb2;border:0;outline:0;letter-spacing:.26em;text-indent:.26em;text-align:center;text-transform:uppercase;font:700 clamp(21px,3.1vw,38px) system-ui;user-select:text;-webkit-user-select:text;caret-color:#fff6d7}
+#initials::placeholder{color:#90a5ad}
+#initials:focus-visible{outline:2px solid #ffe493;border-radius:8px}
+#download{position:absolute;cursor:pointer;color:transparent;font-size:0;border-radius:9px}
+#download:focus-visible,.scrollWindow:focus-visible{outline:2px solid #ffe493;outline-offset:2px}
+/* The frame uses the available width. Let the canvas render additional
+   landscape on wider displays. Protect the controls on extreme aspect ratios. */
+main{width:min(100%,240vh);height:min(100vh,66.666667vw);
+     width:min(100%,240dvh);height:min(100dvh,66.666667vw)}
+@media (max-width:730px) and (orientation:portrait), (max-width:1024px) and (max-aspect-ratio:4/5){
+ main{width:min(100%,73.21773vh);height:min(100vh,136.57895vw);
+      width:min(100%,73.21773dvh);height:min(100dvh,136.57895vw)}
+}
+@media (max-height:540px) and (orientation:landscape) and (pointer:coarse){
+ main{height:min(100vh,70.46875vw);height:min(100dvh,70.46875vw)}
+}
+#filmMatte{position:fixed;inset:0;background:#000;pointer-events:none}
+#filmTools:focus-within{opacity:1!important;pointer-events:auto!important}
+#filmTools{position:absolute;right:clamp(10px,2%,24px);top:clamp(10px,2%,22px);z-index:2}
+#filmTools{display:flex;gap:8px;align-items:center}
+#filmTools[hidden],#filmTools [hidden]{display:none}
+#filmTools button{--cut:7px;position:relative;color:#fff2d6;cursor:pointer;font:500 clamp(12px,1vw,14px) system-ui,sans-serif;min-height:34px;padding:6px 16px;border-radius:0;background:#0d2729d9;touch-action:manipulation}
+#filmTools button,#filmTools button::before{clip-path:polygon(var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,var(--cut) 100%,0 calc(100% - var(--cut)),0 var(--cut))}
+#filmTools button::before{content:"";position:absolute;inset:3px;--cut:5px;pointer-events:none;background:linear-gradient(135deg,#c8e2ca88 4.4px,transparent 4.5px) top left,linear-gradient(-135deg,#c8e2ca88 4.4px,transparent 4.5px) top right,linear-gradient(45deg,#c8e2ca88 4.4px,transparent 4.5px) bottom left,linear-gradient(-45deg,#c8e2ca88 4.4px,transparent 4.5px) bottom right;background-size:6px 6px;background-repeat:no-repeat;box-shadow:inset 0 0 0 1px #c8e2ca88}
+#filmTools button:hover,#filmTools button:focus-visible{background:#355c55}
+#filmTools button:focus-visible::before{box-shadow:inset 0 0 0 2px #ffe199}
+#filmSeek{accent-color:#ffda8b;width:min(24vw,220px);cursor:pointer}
+#filmGo{min-height:34px;touch-action:manipulation}
+@media(pointer:coarse){#filmTools button{min-height:38px}}
+
+
+#viewStatus{position:absolute;z-index:5;top:10%;left:1.4%;color:#fff5d7;background:#08191ee8;border-radius:6px;font:500 13px/1.4 system-ui,sans-serif;padding:6px 12px;opacity:0;pointer-events:none}
+#viewStatus[data-view="wide"]{animation:confirmWide 1.25s ease both}
+#viewStatus[data-view="original"]{animation:confirmOriginal 1.25s ease both}
+@keyframes confirmWide{0%,68%{opacity:1}100%{opacity:0}}
+@keyframes confirmOriginal{0%,68%{opacity:1}100%{opacity:0}}
+
+.snd{color:#fffae9;font:14px/1.45 system-ui,sans-serif}
+.snd button,#mixButton{position:relative;touch-action:manipulation;cursor:pointer;color:inherit;background:#244443;border:1px solid #80b6a873;padding:7px 12px;min-height:35px;font:600 13px/1.25 system-ui,sans-serif;border-radius:8px}
+.snd button:hover,#mixButton:hover{filter:brightness(1.24)}
+.snd button:focus-visible,#mixButton:focus-visible{outline:2px solid #ffda8b;outline-offset:2px}
+.snd button:disabled{opacity:.55;cursor:default}
+.snd button.golden{position:relative;display:block;width:100%;min-height:43px;color:#302518;font-size:14px;border:0;border-radius:0;background:linear-gradient(#ffe6a1,#edb961)}
+.snd button.golden,.snd button.golden:before{--cut:8px;clip-path:polygon(0 var(--cut),var(--cut) 0,calc(100% - var(--cut)) 0,100% var(--cut),100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,var(--cut) 100%,0 calc(100% - var(--cut)))}
+.snd button.golden:before{content:'';position:absolute;inset:3px;--cut:6px;border:1px solid #61471952;pointer-events:none}
+.snd button.golden:focus-visible{background:#fff6cb;color:#152728}
+#gameFrame #audioStart{position:absolute;inset:0;z-index:11;display:grid;place-items:center;background:#000}
+#gameFrame #audioStart[hidden],#mixButton[hidden],.snd [hidden]{display:none}
+.startOptions{display:grid;gap:11px;min-width:min(71vw,229px);text-align:center}
+.musicRule{color:#ffe2a2;display:flex;align-items:center;gap:11px;justify-content:center;margin-bottom:9px}
+.musicRule::before,.musicRule::after{content:'';height:1px;width:32%;background:linear-gradient(90deg,transparent,#d3ab64)}
+.musicRule::after{transform:scaleX(-1)}
+#gameFrame{--edge:clamp(9px,1.6%,20px);--top:clamp(10px,2%,22px);--button:36px}
+#mixButton{position:absolute;top:var(--top);z-index:12;display:grid;place-items:center;min-height:var(--button);background:#0b2024d9;color:#fff0c7;border:1px solid #e2d6ac60;box-shadow:0 1px 8px #02080b46}
+#mixButton{right:var(--edge);height:var(--button);width:var(--button);padding:0;border-radius:50%}
+#mixButton svg{pointer-events:none}
+#mixButton .noSound,#mixButton.off .waves{display:none}
+#mixButton.off .noSound{display:block}
+#mixButton.off{color:#dfdfd7}
+#mixButton.playing{top:max(7px,calc(6.05% - 18px))}
+#filmTools{right:calc(var(--edge) + var(--button) + 9px);top:var(--top);max-width:calc(100% - var(--edge) * 2 - var(--button) - 9px)}
+#filmTools button{flex:none}
+#filmSeek{min-width:0;flex:0 1 auto}
+@media(max-width:860px),(max-height:540px) and (orientation:landscape) and (pointer:coarse),(max-width:1024px) and (max-aspect-ratio:4/5){
+ #gameFrame{--button:34px;--edge:9px}
+ #mixButton.playing{top:13.6%}
+}
+@media(max-width:650px){
+ #filmTools button{padding:6px 10px}
+}

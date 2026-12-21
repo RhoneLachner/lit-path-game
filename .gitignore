@@ -1,0 +1,26 @@
+# Build output. CI rebuilds dist/ from source.
+/dist/
+*.zip
+
+# Dependencies and tool output
+node_modules/
+coverage/
+*.log
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*~

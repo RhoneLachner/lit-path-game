@@ -1,0 +1,49 @@
+{
+  "levels": {
+    "music": 0.4,
+    "effects": 0.8
+  },
+  "tracks": {
+    "opening": {
+      "file": "assets/music/intro.flac",
+      "level": 6.309573
+    },
+    "hollow": {
+      "file": "assets/music/the-hollow.flac",
+      "level": 4.466836
+    },
+    "shrine": {
+      "file": "assets/music/shrine-of-winds.flac",
+      "level": 2.818383
+    },
+    "closing": {
+      "file": "assets/music/ending.flac",
+      "level": 3.548134
+    }
+  },
+  "effects": {
+    "page-turn": "assets/effects/page-turn.wav",
+    "reunion-shimmer": "assets/effects/reunion-shimmer.wav",
+    "aura-down": "assets/effects/aura-down.wav",
+    "aura-up": "assets/effects/aura-up.wav",
+    "clear": "assets/effects/clear.wav",
+    "coin-in": "assets/effects/coin-in.wav",
+    "coin-out": "assets/effects/coin-out.wav",
+    "cub-warning": "assets/effects/cub-warning.wav",
+    "feather": "assets/effects/feather.wav",
+    "greeting": "assets/effects/greeting.wav",
+    "landing": "assets/effects/landing.wav",
+    "light": "assets/effects/light.wav",
+    "miss": "assets/effects/miss.wav",
+    "pip-center": "assets/effects/pip-center.wav",
+    "pip-left": "assets/effects/pip-left.wav",
+    "pip-right": "assets/effects/pip-right.wav",
+    "select": "assets/effects/select.wav",
+    "step-1": "assets/effects/step-1.wav",
+    "step-2": "assets/effects/step-2.wav",
+    "summit-bell": "assets/effects/summit-bell.wav",
+    "tick-snap": "assets/effects/tick-snap.wav",
+    "together": "assets/effects/together.wav",
+    "wash": "assets/effects/wash.wav"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "lit-path-game",
+  "version": "0.132.0",
+  "private": true,
+  "description": "The Lit Path, a short game about trading psychology and decisions under pressure.",
+  "author": "Rhone Lachner",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/preview.mjs",
+    "test": "node --test"
+  }
+}
