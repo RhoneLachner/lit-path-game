@@ -38,6 +38,8 @@ function createMixer(bank, custom, notify) {
       if(!ac){
         const Context=window.AudioContext||window.webkitAudioContext;
         if(!Context)throw new Error('No Web Audio');
+        // iOS mutes Web Audio in Silent Mode unless the page asks for playback, as video does.
+        try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}
         ac=new Context();
         const limiter=ac.createDynamicsCompressor();
         limiter.threshold.value=-6; limiter.ratio.value=6;limiter.knee.value=5;
