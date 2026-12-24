@@ -113,7 +113,7 @@ const cinderMoving=()=>S.phase==='watch'&&S.cinder.headStart<shortcutDuration||
 const cinderClock=()=>S.time+S.cinder.headStart+(S.cinder.lead||0);
 const cinderDistance=()=>foe.len*clamp(cinderClock()/cinderTrip);
 // The final climb has a fixed duration. At the steps we know whether to
-// give Tick his reflection here so Cinder can have the last word at the bell.
+// give Tick his reflection here to leave room for Cinder or the crown at the bell.
 const cinderFirst=(remaining=0)=>fullTrail&&cinderClock()+remaining>cinderTrip+1e-6;
 const cinderAtBell=()=>S.phase==='summit'&&cinderFirst();
 const rate=()=>(S.phase==='trail'||pacing())&&held;

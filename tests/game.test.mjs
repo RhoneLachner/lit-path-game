@@ -18,6 +18,7 @@ function game(low = false) {
   const music = [];
   const mixer = {
     volume: { effects: 0.8 },
+    river: level => { mixer.water = level },
     fx: id => effects.push(id),
     sync: (track, time, loop, paused, level) => music.push({ track, time, loop, paused, level }),
     prepare() {},
@@ -244,3 +245,80 @@ for (const lights of [1, 2]) {
       lights === 1 ? '−½ Aura' : '+½ Aura');
   });
 }
+
+test('Glasswater follows distance on either crossing and goes quiet by Wick', () => {
+  const {run,state} = game();
+  const l=state.lower;
+  function at(leg,progress,fraction){
+    Object.assign(l,{leg,progress,step:'walk',span:1});
+    state.age=fraction;
+    return run('sound.score.update(); mixer.water');
+  }
+  assert.equal(at('woods',.17,.5),0);
+  const approach=at('woods',.17,.85);
+  assert.ok(approach>0 && approach<1);
+  for(const leg of ['bridge','stones']) {
+    assert.equal(at(leg,.31,0),1);
+    assert.equal(at(leg,.31,.6),1);
+  }
+  const bank=at('bank',.407,1);
+  assert.equal(bank,at('bridge',.31,1));
+  assert.ok(bank>0 && bank<1);
+  assert.ok(at('rise',.43,.5)<bank);
+  assert.equal(at('rise',.43,1),0);
+});
+
+test('River stays on one loop, stops on pause and respects mute', async () => {
+  const voices = [];
+  class AudioContext {
+    state = 'running';
+    currentTime = 0;
+    createDynamicsCompressor() {
+      return {threshold:{},ratio:{},knee:{},connect(){}};
+    }
+    createGain() {
+      return {connect(){},gain:{cancelScheduledValues(){},setTargetAtTime(v){this.value=v}}};
+    }
+    createBufferSource() {
+      return {connect(){},start(){voices.push(this)},stop(){this.stopped=true}};
+    }
+    async decodeAudioData() {return {duration:10.2}}
+  }
+  const mixer = runInNewContext(source + "\ncreateMixer({fx:{river:'AA=='}},{},()=>{})",
+    {window:{AudioContext},document:{hidden:false},atob,low:false});
+  assert.ok(mixer.enable());
+  await new Promise(resolve=>setImmediate(resolve));
+  for(const level of [0,.2,.7,1,1,.5])mixer.river(level);
+  assert.equal(voices.length,1);
+  assert.equal(voices[0].loop,true);
+  mixer.stopAll();
+  assert.equal(voices[0].stopped,true);
+  mixer.volume.mute=true;
+  mixer.river(1);
+  assert.equal(voices.length,1);
+  mixer.volume.mute=false;
+  mixer.river(.5);
+  mixer.river(0);
+  assert.equal(voices.length,2);
+  assert.equal(voices[1].stopped,true);
+});
+
+test('Tick reflects at the steps and saves the crown line for the bell, even when Cinder is there first', () => {
+  const { run, state } = game();
+  run(readFileSync(new URL('../src/shrine/prompts.js', import.meta.url), 'utf8'));
+  const crownLine = 'I believe this crown belongs to you. Fortunately, it fits me.';
+  const tickSays = (phase, energy, cinderIsFirst) => {
+    Object.assign(state, { phase, energy, time: cinderIsFirst ? run('cinderTrip') + 1 : 0 });
+    return run('shrineComment()')[1];
+  };
+  const reflection = tickSays('steps', 5, false);
+  assert.ok(reflection);
+  assert.notEqual(reflection, crownLine);
+  for (const cinderIsFirst of [false, true]) {
+    assert.equal(tickSays('summit', 5, cinderIsFirst), crownLine);
+    assert.equal(run('cinderAtBell()'), cinderIsFirst);
+  }
+  assert.equal(tickSays('summit', 4, true), '');
+  assert.ok(tickSays('summit', 4, false));
+  assert.equal(tickSays('finish', 5, false), crownLine);
+});

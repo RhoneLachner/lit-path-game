@@ -301,16 +301,16 @@ function mother(x,y,z,dir,t,step=0,walk=0,bow=0,blink=false,relief=0,nestle=0){
  const bob=walk*2.4*abs(sin(step*2+.33))+1.1*sin(2.7*t);
  contact(x-dir*7*z,y,92*z);glow(g,x,y-63*z,110*z,'#7eb7ee',.15);
  push(x,y,z);g.scale(dir,1);g.translate(-138,-174);
- // A four-beat walk with alternating pairs and a small lift on each recovery.
+ // Negative rotation swings a lifted paw toward the nose, even when mirrored.
  for(const i of [0,1]){
   let phase=step+i*PI+.53;
-  pivot(cast.legs[i],i?195:108,121,.27*walk*sin(phase),0,-walk*9*Math.max(0,cos(phase))-.2*bob)
+  pivot(cast.legs[i],i?195:108,121,-.27*walk*sin(phase),0,-walk*9*Math.max(0,cos(phase))-.2*bob)
  }
  pivot(cast.brush,86,96,.08*sin(t*2.6)+.115*walk*sin(step)+bow*.13+relief*(.14-.11*nestle)*sin(t*8.5),4,-bob);
  g.drawImage(cast.vixen,0,-bob);
  for(const i of [2,3]){
    let phase=step+(i-1)*PI+.53;
-   pivot(cast.legs[i],i===3?171:90,116,.28*walk*sin(phase),0,-walk*9*Math.max(0,cos(phase))-.25*bob)
+   pivot(cast.legs[i],i===3?171:90,116,-.28*walk*sin(phase),0,-walk*9*Math.max(0,cos(phase))-.25*bob)
  }
  // Lower her muzzle towards the fallen lamp, keeping a fixed neck joint.
  const turn=1.045*bow-.025*cos(t*2.15)+.03*walk*sin(step);
@@ -2037,7 +2037,7 @@ function home(t){
  glow(g,0,0,102,'#ff9b3b',lantern);pop();
  // The homeward pair separate at the cottage. The fox slips back into the trees.
  const vanish=1-range(t,16.01,17.18);
- opacity(vanish,()=>mother(fox,449,.52,t<15.64?1:-1,t,fox*.126,1-cycle(t,14.88,15.33,15.62,16),0));
+ opacity(vanish,()=>mother(fox,449,.52,t<15.64?1:-1,t,(t<15.64?fox:2*guideWalk(15.64)[0]-fox)*.126,1-cycle(t,14.88,15.33,15.62,16),0));
  traveler({x,y:feet,z:.366-.08*climb,step:x*.126,t,
    pace:1-.38*range(t,15.63,16.55),head:-.11*range(t,14.6,15.5),light:1});
  opacity(.135-.075*guided,()=>skyWash('#020920'));

@@ -157,17 +157,20 @@ function summitInsight(){
  if(S.breaks)return ['Tick  ·  Perspective','You went back for the cub. How often do you give yourself time to recover after a mistake?'];
  return ['Tick  ·  Perspective','At the oak you had a second chance. At the ridge you kept your coins. Which decision would you repeat?']
 }
+const crownComment=['Tick  ·  At Max','I believe this crown belongs to you. Fortunately, it fits me.'];
 function shrineComment(){
  if(fullTrail)switch(S.phase){
-   case 'summit':return cinderAtBell()?['','']:summitInsight();
+   case 'summit':
+     if(aura()===5)return crownComment;
+     return cinderAtBell()?['','']:summitInsight();
    case 'trail':if(S.marks.length===1&&!S.separated&&!S.marks[0])return ['Tick  ·  Comparison','You left on Cinder’s signal. When did his plan become yours?'];break;
    case 'atGate':return ['Tick  ·  Comparison','Cinder’s chasing a record. You’re getting a cub back to his mother.'];
    case 'windResult':return blown()?
      ['Tick  ·  Luck','One win is a very small sample. Even by frog standards.']:
      S.outcome==='lost'?['Tick  ·  Hindsight','Would winning have made that decision any better?']:
      ['Tick  ·  Discipline','Passing on an opportunity can feel remarkably similar to losing one.'];
-   case 'finish':if(aura()===5)return ['Tick  ·  At Max','I believe this crown belongs to you. Fortunately, it fits me.'];break;
-   case 'steps':if(cinderFirst(climbTime(false)))return summitInsight();
+   case 'finish':if(aura()===5)return crownComment;break;
+   case 'steps':if(aura()===5||cinderFirst(climbTime(false)))return summitInsight();
     if(blown())return ['Tick  ·  Luck','A good outcome can make a broken rule look like a brilliant idea.'];break;
  }
  switch(S.phase){

@@ -314,7 +314,7 @@ function addHat(face){
 }
 
 return function(g,t,x,bottom,width,crowned,lost,action=''){
- expression=action||(lost?'hmm':cinderAtBell()?'quiet':'talk');
+ expression=action||(lost?'hmm':cinderAtBell()&&!tickCommentary()[1]?'quiet':'talk');
  const height=round(width*60/68);
  g.save();
  g.translate(x+width,round(bottom-height+(low||action?0:4*sin(t*2.7))));

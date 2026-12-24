@@ -48,7 +48,9 @@ function createMixer(bank, custom, notify) {
         master.gain.value=volume.mute?0:.88;
         music.gain.value=volume.music*duck;effects.gain.value=volume.effects;
         for(const [id,clip] of Object.entries(bank.fx)){
-          fxBuffers.set(id,decode(bytes(clip)).catch(()=>null))
+          const decoded=decode(bytes(clip)).catch(()=>null);
+          if(id==='river')decoded.then(buffer=>{riverBuffer=buffer});
+          else fxBuffers.set(id,decoded)
         }
       }
       if(ac.state!=='running')ac.resume().catch(()=>notify('Tap a sound control to resume audio.'));
@@ -70,6 +72,24 @@ function createMixer(bank, custom, notify) {
     voice.stopped=true;
     gain(voice.f,0,fade/4);
     try{voice.v.stop(ac.currentTime+fade)}catch{}
+  }
+  // A single bed on the effects bus follows distance, including when the player stops.
+  let riverBuffer=null,riverVoice=null,riverLevel=0;
+  function river(amount){
+    if(!ac||!riverBuffer)return;
+    const level=volume.mute||document.hidden||!volume.effects?0:.34*amount;
+    if(level===riverLevel)return;
+    riverLevel=level;
+    if(!level){
+      stop(riverVoice,.16);riverVoice=null;
+      return
+    }
+    if(!riverVoice){
+      riverVoice=source(riverBuffer,effects,0);
+      riverVoice.v.loop=true;
+      riverVoice.v.start()
+    }
+    gain(riverVoice.f,level,.095)
   }
   let fxGeneration=0;
   async function fx(id,delay=0,offset=0,rate=1,count=1){
@@ -95,7 +115,7 @@ function createMixer(bank, custom, notify) {
     }
   }
   function stopEffects(){
-    fxGeneration++;recent.clear();
+    river(0);fxGeneration++;recent.clear();
     for(const v of voices)stop(v,.035)
   }
   function forget(fade=.12){
@@ -210,7 +230,7 @@ function createMixer(bank, custom, notify) {
       if(ticket===generation){active={id,start:ac.currentTime-request.time};notify('Music could not load. Effects are still available.')}
     })
   }
-  return {volume,enable,adjust,fx,sync,prepare,releaseOpening,stopAll,stopEffects,
+  return {volume,enable,adjust,fx,river,sync,prepare,releaseOpening,stopAll,stopEffects,
     get running(){return ac?.state==='running'}}
 }
 

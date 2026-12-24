@@ -216,7 +216,7 @@ function paint(){
  const signal=S.phase==='gate'&&S.litAt.length===1?'The left lantern is gold. The right is still blue.':inLower()&&onStones(S.lower)?'River limit '+S.lower.limit+'.':'';
  const board=S.phase==='finish'?scoreSummary():'';
  // Keep optional commentary out of the live control announcements.
- const tip=overlay||cinderAtBell()?'':tickCommentary().join(' ');
+ const tip=overlay?'':tickCommentary().join(' ').trim();
  if($('commentary').textContent!==tip)$('commentary').textContent=tip;
  if(overlay==='journal')announce(journalText());
  else if(overlay==='rank'&&riverPractice)announce(rank()+' · '+S.energy+' Aura out of 5. '+panelText());

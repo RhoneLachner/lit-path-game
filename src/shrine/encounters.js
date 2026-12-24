@@ -4,7 +4,7 @@ function postLantern(x,y,age,t,blueSignal=false){
  g.save();g.translate(x,y);
  oval(g,0,0,18,4,'#24132eb0');
  if(on)glow(g,0,-15,52+15*flare,'#ff9911',.54+.07*sin(t*3)+.28*flare);
- else if(blueSignal)glow(g,0,-15,67,'#075aff',.93+.05*sin(t*3));
+ else if(blueSignal)glow(g,0,-15,73,'#0966ff',.95+.05*sin(t*3));
  g.save();g.beginPath();
  const rim=[[-14,0],[-14,-25],[-18,-29],[-18,-32],[-4,-40],[-3,-44],[-6,-49],[-4,-53],[1,-54],[5,-50],[4,-46],[2,-44],[3,-40],[18,-32],[18,-28],[14,-25],[14,-1],[0,4]];
  for(const [dx,dy] of rim)g.lineTo(dx,dy);
@@ -35,8 +35,8 @@ function postLantern(x,y,age,t,blueSignal=false){
    line(g,[-13,-3,0,1,13,-3],'#462733',1.6);
    if(blueSignal){
      // Keep the spill saturated blue against the turquoise runes and sunlit stone.
-     glow(g,0,-13,39,'#064bff',.89+.06*sin(t*3));
-     glow(g,0,-13,17,'#77bbff',.84)
+     glow(g,0,-13,43,'#085aff',.93+.06*sin(t*3));
+     glow(g,0,-13,18,'#83c5ff',.88)
    }
  }
  g.restore()

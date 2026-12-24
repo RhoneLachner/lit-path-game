@@ -65,6 +65,8 @@ function createScore(mixer) {
    }
    mixer.sync(song,time,true,paused,dim);
    if(paused)return;
+   // Both routes share the fork at .31 and the far bank at .43.
+   mixer.river(inLower()?cycle(journeyProgress(),.265,.31,.407,.457):0);
    if(finish&&bellPending){
      if(S.age<5.25)fx('summit-bell',0,S.age);
      mixer.prepare('closing');

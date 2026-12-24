@@ -315,7 +315,7 @@ function coach(){
  buttonFace(g,tx+askInset,bottom+4,tw-askInset*2,askHeight,'choice',hover==='ask');
  word('Ask Tick',tx+tw/2,bottom+4+askHeight/2,small?21:wide?desktopType(18,16):20,'#cefff3','center');
  control('ask',tx+askInset,bottom+4,tw-askInset*2,askHeight,'Ask Tick for a hint');
- if(cinderAtBell())return;
+ if(!body)return;
  if(!overlay&&S.phase!=='finish')rememberTake(title,body);
  const alert=inLower()&&S.lower.step==='joined';
  const indent=alert?(small?23:19):0;
